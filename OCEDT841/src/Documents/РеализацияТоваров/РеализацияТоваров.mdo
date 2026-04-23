@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="04d76eb6-ffb9-4b6d-8922-202e61b271ad">
+  <producedTypes>
+    <objectType typeId="90585d76-51c6-456f-97cf-5185497ae00c" valueTypeId="d5d3aa0a-b7df-42ec-a755-9ca51c5abcb1"/>
+    <refType typeId="ca6cf2c4-2785-436c-ac58-41b47c9da781" valueTypeId="d7800772-cb77-4fc7-827b-c657dec30c52"/>
+    <selectionType typeId="0e25a662-3f08-42f3-ac23-aed97715ca82" valueTypeId="66069412-f720-46d8-bd0d-073c6828316b"/>
+    <listType typeId="2efedbf2-567f-4f5b-be28-bb07d29cf294" valueTypeId="01437cfe-031e-4f5b-ab19-87f9e7d569d9"/>
+    <managerType typeId="2bd280ee-24c5-4611-9bd8-2bf997ac1f8a" valueTypeId="832d6975-23fc-4a93-b18d-24c1b82cbf4a"/>
+  </producedTypes>
+  <name>РеализацияТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реализация товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РеализацияТоваров.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.РеализацияТоваров.Form.ФормаДокумента</defaultObjectForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <forms uuid="94398d9b-1c2a-4bd9-aeb2-b00ee15bb976">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Document>
